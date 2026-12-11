@@ -30,9 +30,9 @@
   <properties>
     <!-- indentation is intentionally broken -->
     <changelist>-SNAPSHOT</changelist>
-    <java.version>11</java.version>
-    <maven.compiler.source>11</maven.compiler.source>
-    <maven.compiler.target>11</maven.compiler.target>
+    <java.version>25</java.version>
+    <maven.compiler.source>25</maven.compiler.source>
+    <maven.compiler.target>25</maven.compiler.target>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <revision>0.0.1</revision>
@@ -116,7 +116,7 @@
               <goal>jar</goal>
             </goals>
             <configuration>
-              <source>11</source>
+              <source>25</source>
             </configuration>
           </execution>
         </executions>
@@ -163,7 +163,7 @@
                   <version>3.2.5</version>
                 </requireMavenVersion>
                 <requireJavaVersion>
-                  <version>[11,12)</version>
+                  <version>[25,26)</version>
                 </requireJavaVersion>
                 <banDynamicVersions></banDynamicVersions>
                 <requirePluginVersions>
